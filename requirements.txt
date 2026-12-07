@@ -1,8 +1,9 @@
-# TODO: add packages as you use them, e.g.
-# pandas
-# numpy
-# scikit-learn
-# matplotlib
-# seaborn
-# torch
-# transformers
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+scikit-learn>=1.5
+sklearn-crfsuite>=0.5
+nltk>=3.9
+gensim>=4.3
+torch>=2.4
+transformers>=4.45

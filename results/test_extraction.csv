@@ -1,0 +1,4 @@
+model,precision,recall,f1
+CRF,0.8213,0.7278,0.7717
+BiLSTM + Linear,0.7913,0.8111,0.8011
+BERT,0.8405,0.8639,0.8521

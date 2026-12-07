@@ -1,0 +1,4 @@
+model,accuracy,macro_f1
+SVM,0.6854,0.5648
+BiLSTM + Attention,0.7107,0.6196
+BERT,0.8146,0.7415
